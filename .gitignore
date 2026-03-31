@@ -1,0 +1,45 @@
+# Build
+bin/
+obj/
+Debug/
+Release/
+
+# Node
+node_modules/
+.next/
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# User files
+*.user
+*.suo
+*.rsuser
+
+# Test
+TestResults/
+
+# Database
+*.mdf
+*.ldf
+*.ndf
+
+# EF Core migrations
+Migrations/
+
+# Environment configs
+appsettings.Development.json
